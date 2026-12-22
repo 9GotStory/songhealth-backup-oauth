@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy</title>
+<title>Privacy Policy - Songhealth VPS Backup</title>
 <style>
 body {
     font-family: system-ui, sans-serif;
@@ -30,22 +30,37 @@ footer { border-top: 1px solid #cbd5e1; }
 <main>
 <h1>Privacy Policy</h1>
 
+        <p>This policy explains how Songhealth VPS Backup handles
+        Google user data. Last updated: 22 December 2026.</p>
         <h2>Google Drive Access</h2>
         <p>The application uses Google Drive API to create,
-        read, update and remove its backup files.</p>
+        read, update and remove its backup files. It requests
+        only the <code>drive.file</code> scope, which limits access
+        to files created by or opened with the application.
+        It cannot access other files in Google Drive.</p>
         <h2>Data Protection</h2>
         <p>Backup contents are encrypted locally using Restic
         before being transferred to Google Drive.</p>
+        <p>The OAuth token that grants access to Google Drive is
+        stored only in the Rclone configuration on the backed-up
+        server, where only authorized administrators can access it.</p>
         <h2>Data Usage</h2>
         <p>Google user data is used solely for backup,
         integrity verification and recovery operations.
         It is not sold or used for advertising.</p>
+        <h2>Data Sharing</h2>
+        <p>Google user data is not shared with or transferred
+        to third parties.</p>
         <h2>Data Retention and Deletion</h2>
         <p>Backup retention and deletion are controlled
         by the authorized administrator.</p>
         <h2>Revoking Access</h2>
         <p>Google account holders can revoke application access
-        through their Google Account security settings.</p>
+        through their
+        <a href="https://myaccount.google.com/connections">Google Account
+        connections</a> page. Revoking access does not delete backup
+        files already stored in Google Drive. The account holder
+        can delete those files in Google Drive.</p>
         <h2>Contact</h2>
         <p>Contact the administrator using the support email
         provided on the Google OAuth consent screen.</p>
